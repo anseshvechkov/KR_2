@@ -8,7 +8,7 @@
  "student": {
   "name": "Швечков Антон Сергеевич",
   "role": "Студент 2 курса",
-  "email": "УКАЖИТЕ_ПОЧТУ@edu.hse.ru",
+  "email": "anseshvechkov@edu.hse.ru",
   "photo": "img/anton.jpg",
   "links": [
    {"title": "Контрольная работа 1", "url": "https://github.com/anseshvechkov/KR_1"},
